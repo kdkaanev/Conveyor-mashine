@@ -42,6 +42,8 @@ GVL_IO.FaultCode := Conveyor.FaultCode;
 
 IF GVL_IO.Mode = E_ConveyorMode.AUTO THEN
 	StartTrigger(CLK := GVL_IO.StartButton);
+	
+
 END_IF
 
 StopTrigger(CLK := GVL_IO.StopButton);

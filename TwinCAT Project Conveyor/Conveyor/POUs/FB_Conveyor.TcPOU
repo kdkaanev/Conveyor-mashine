@@ -116,7 +116,8 @@ IF ModeChanged THEN
     IF State <> E_ConveyorState.FAULT THEN
         State := E_ConveyorState.IDLE;
     END_IF
-
+	
+	PreviousMode := Mode;
     HandleModeChange := TRUE;
 END_IF]]></ST>
       </Implementation>
