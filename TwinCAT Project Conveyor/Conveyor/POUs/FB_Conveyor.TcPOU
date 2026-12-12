@@ -10,7 +10,9 @@ VAR_INPUT
 	Reset			:	BOOL;
 	
 	AutoMode      	:	BOOL;
+	//sensor entry
 	SensorEntry   	: 	BOOL;
+	//sensor exit
     SensorExit    	: 	BOOL;
 	
 	Mode	:	E_ConveyorMode;

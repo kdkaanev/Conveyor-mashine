@@ -15,7 +15,7 @@
 		</System>
 		<Plc>
 			<Project GUID="{B3E15C65-8EFA-427A-9B96-542FCBA5F584}" Name="Conveyor" PrjFilePath="Conveyor\Conveyor.plcproj" TmcFilePath="Conveyor\Conveyor.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e">
-				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{D3061A5B-F376-73FC-57AD-C8C9FA766D51}" TmcPath="Conveyor\Conveyor.tmc">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{0AF4501E-FCC8-DA2D-E4C3-36F4F57C4D1A}" TmcPath="Conveyor\Conveyor.tmc">
 					<Name>Conveyor Instance</Name>
 					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
 					<Vars VarGrpType="2" AreaNo="1">

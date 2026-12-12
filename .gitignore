@@ -259,3 +259,23 @@ paket-files/
 # Python Tools for Visual Studio (PTVS)
 __pycache__/
 *.pyc
+
+
+# SQLite databases
+*.sqlite3-shm
+*.sqlite3-wal
+*.sqlite3
+
+
+.env.local
+.env
+
+# TwinCAT generated files
+**/_Boot/
+**/_CompileInfo/
+*.compileinfo
+*.bak
+*.~u
+
+# IDE
+.vscode/
