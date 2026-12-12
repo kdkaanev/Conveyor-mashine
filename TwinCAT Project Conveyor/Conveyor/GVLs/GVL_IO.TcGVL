@@ -9,13 +9,16 @@ VAR_GLOBAL
 	EmergencyStop	:	BOOL;
 	Reset			:	BOOL;
 	
-	SensorEntry		:	BOOL;
-	SensorExit		:	BOOL;
+	SensorEntry AT %I*		:	BOOL;
+	SensorExit	AT %I*		:	BOOL;
+	
+	
 	AutoMode		:	BOOL;
 	
 	
 	//Output
-	Motor			:	BOOL;
+	Motor		AT %Q*	:	BOOL;
+	
 	MotorStopped 	: 	BOOL;
 	GreenLamp 		:	BOOL;
 	RedLamp 		:	BOOL;
