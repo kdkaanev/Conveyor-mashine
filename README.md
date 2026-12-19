@@ -258,3 +258,22 @@ The EL2008 output is linked to the conveyor motor control.
 ## 10. Project Purpose
 
 This project demonstrates the integration of industrial automation and web technologies, combining PLC programming, EtherCAT communication, Python-based data acquisition, backend development, database management, and frontend visualization.
+
+## 🎬 Project Demonstration
+
+Watch the Conveyor Simulator in action:
+
+**[▶ Watch the Full Demonstration](https://youtu.be/0ifRz0NMD1g)**
+
+The demonstration covers:
+
+- PLC programming with Beckhoff TwinCAT 3 (Structured Text).
+- Automatic and Manual operating modes.
+- Sensor simulation and EtherCAT I/O.
+- TwinCAT HMI visualization.
+- Python-based sensor simulation using ADS.
+- Real-time web monitoring dashboard.
+- Production counter and performance charts.
+- Fault detection and alarm monitoring.
+
+English subtitles are available.
